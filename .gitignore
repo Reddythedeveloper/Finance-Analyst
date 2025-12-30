@@ -1,0 +1,15 @@
+# Data files (Too large for GitHub)
+*.txt
+*.parquet
+*.csv
+*.db
+*.wal
+
+# Python environment
+venv/
+.conda/
+__pycache__/
+
+# System files
+.DS_Store
+Thumbs.db
